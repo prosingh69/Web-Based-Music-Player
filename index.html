@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RaagVibe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+  </head>
+  <body class="no-select">
+    <div class="container flex roboto">
+      <div class="left bg-black">
+        <div class="home rounded margin bg-grey p-1 roboto">
+          <div class="invert logo flex">
+            <div class="logo-title flex item-center">
+              <img class="logomain" src="logo3.svg" alt="" />
+              <h2 class="invert">RaagVibe</h2>
+            </div>
+            <span id="left-close-btn" class="invert">X</span>
+          </div>
+
+          <ul>
+            <li>
+              <img
+                class="invert"
+                src="home-wifi-svgrepo-com.svg"
+                alt="home"
+              />Home
+            </li>
+            <li>
+              <img
+                class="invert"
+                src="search-alt-2-svgrepo-com.svg"
+                alt=""
+              />Search
+            </li>
+          </ul>
+        </div>
+
+        <div class="library bg-grey rounded margin p-1 roboto">
+          <div class="head">
+            <div class="flex">
+              <img class="invert" src="library-new-svgrepo-com.svg" alt="" />
+              <h2>Your library</h2>
+            </div>
+            <div class="songlist">
+              <ul></ul>
+            </div>
+
+            <div class="left-mid">
+              <div class="left-mid-part1">
+                <h3>Create Your First Playlist</h3>
+                <h4>It's easy, we'll help you</h4>
+                <button class="roboto">Create Playlist</button>
+              </div>
+
+              <div class="left-mid-part2">
+                <h3>Let's find some podcats to follow</h3>
+                <h4>we'll keep you updated on new episodes</h4>
+                <button class="roboto">Browse Podcasts</button>
+              </div>
+            </div>
+
+            <div class="footer">
+              <div>
+                <a class="links" href="https://www.spotify.com/in-en/legal/"
+                  >Legal</a
+                >
+              </div>
+              <div>
+                <a
+                  class="links"
+                  href="https://www.spotify.com/in-en/safetyandprivacy/"
+                  >Safety & Privacy Center</a
+                >
+              </div>
+              <div>
+                <a
+                  class="links"
+                  href="https://www.spotify.com/in-en/legal/privacy-policy/"
+                  >Privacy Policy</a
+                >
+              </div>
+              <div>
+                <a
+                  class="links"
+                  href="https://www.spotify.com/in-en/legal/cookies-policy/"
+                  >Cookies</a
+                >
+              </div>
+              <div>
+                <a
+                  class="links"
+                  href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"
+                  >About Ads</a
+                >
+              </div>
+              <div>
+                <a
+                  class="links"
+                  href="https://www.spotify.com/in-en/accessibility/"
+                  >Accessibility</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right bg-grey rounded roboto">
+        <div class="header">
+          <div class="nav">
+            <img
+              class="menu invert"
+              src="./burger-list-menu-navigation-svgrepo-com.svg"
+              alt=""
+            />
+            <svg
+              class="invert navpic"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="currentColor"
+              fill="none"
+            >
+              <path
+                d="M4.00002 5.99951L4.00005 18.0002"
+                stroke="#141B34"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12.4968 12.0109V12.3814C12.5374 15.3525 12.4024 16.3847 11.1519 15.9055L10.8438 15.7236L10.5952 15.5508L10.06 15.1378L9.0596 14.2685L8.03672 13.4047L7.53672 12.9516L7.31406 12.7251L7.05189 12.346L6.99807 12.0097L7.05189 11.6757L7.31406 11.2967L7.53672 11.0701L8.03672 10.617L9.0596 9.75323L10.06 8.8839L10.5952 8.47091L10.8438 8.29813L11.1519 8.11621C12.4024 7.63699 12.5374 8.66922 12.4968 11.6403V12.0109ZM12.4968 12.0109H19.9998"
+                stroke="#141B34"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+
+            <svg
+              class="invert navpic"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="currentColor"
+              fill="none"
+            >
+              <path
+                d="M19.9999 6L19.9998 18.0007"
+                stroke="#141B34"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M11.5028 12.0113V12.3819C11.4622 15.353 11.5972 16.3852 12.8477 15.906L13.1558 15.7241L13.4044 15.5513L13.9396 15.1383L14.94 14.269L15.9629 13.4052L16.4629 12.9521L16.6855 12.7255L16.9477 12.3465L17.0015 12.0102L16.9477 11.6762L16.6855 11.2971L16.4629 11.0706L15.9629 10.6175L14.94 9.75372L13.9396 8.88439L13.4044 8.4714L13.1558 8.29862L12.8477 8.1167C11.5972 7.63748 11.4622 8.66971 11.5028 11.6408V12.0113ZM11.5028 12.0113H3.99983"
+                stroke="#141B34"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="button">
+            <button class="btn invert roboto">Sign up</button>
+            <button class="btn roboto">Log in</button>
+          </div>
+        </div>
+
+        <div class="playlist-modal" id="playlist-view">
+          <div class="modal-header">
+            <h2 id="modal-title">Playlist</h2>
+            <span class="modal-close" id="modal-close-btn">X</span>
+          </div>
+          <div class="modal-songlist">
+            <ul>
+              <li style="padding: 20px">Songs will appear here later.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="playlists">
+          <h1 class="roboto">RaagVibe Playlists</h1>
+          <div class="cardContainer">
+            <div class="card firstcard">
+              <div class="circularButton" id="draggableCardSlider">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./sad-son.png" alt="" />
+              <h2 class="roboto">Sad Songs!</h2>
+              <p>Let the music speak the emotions you can't put into words.</p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./happy.png" alt="" />
+              <h2 class="roboto">Energy Boost!</h2>
+              <p>
+                Brighten your day with the ultimate collection of feel-good
+                tracks.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./vibes.png" alt="" />
+              <h2 class="roboto">Chill Vibes!</h2>
+              <p>
+                Kick back, relax, and let the calm waves of soothing tunes wash
+                over you.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./road.png" alt="" />
+              <h2 class="roboto">Road Trip!</h2>
+              <p>
+                Hit the open road with the perfect soundtrack to fuel your
+                adventure.
+              </D>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./90s.png" alt="" />
+              <h2 class="roboto">Throwback Jams!</h2>
+              <p>
+                Step back in time with the ultimate collection of nostalgic
+                hits.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./latelofi.png" alt="" />
+              <h2 class="roboto">Late-Night Lo-Fi!</h2>
+              <p>When the world goes quiet, let the soft beats take over.</p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./danceparty.png" alt="" />
+              <h2 class="roboto">Dance Party Hits!</h2>
+              <p>
+                Our Dance Party Hits Playlist is packed with the hottest beats.
+              </p>
+            </div>
+          </div>
+
+          </div>
+
+        <div class="playlists">
+          <h1 class="roboto">Trending Artists</h1>
+          <div class="cardContainer">
+            <div class="card firstcard">
+              <div class="circularButton" id="draggableCardSlider">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./sad-son.png" alt="" />
+              <h2 class="roboto">Sad Songs!</h2>
+              <p>Let the music speak the emotions you can't put into words.</p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./happy.png" alt="" />
+              <h2 class="roboto">Energy Boost!</h2>
+              <p>
+                Brighten your day with the ultimate collection of feel-good
+                tracks.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./vibes.png" alt="" />
+              <h2 class="roboto">Chill Vibes!</h2>
+              <p>
+                Kick back, relax, and let the calm waves of soothing tunes wash
+                over you.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./road.png" alt="" />
+              <h2 class="roboto">Road Trip!</h2>
+              <p>
+                Hit the open road with the perfect soundtrack to fuel your
+                adventure.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./90s.png" alt="" />
+              <h2 class="roboto">Throwback Jams!</h2>
+              <p>
+                Step back in time with the ultimate collection of nostalgic
+                hits.
+              </p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./latelofi.png" alt="" />
+              <h2 class="roboto">Late-Night Lo-Fi!</h2>
+              <p>When the world goes quiet, let the soft beats take over.</p>
+            </div>
+
+            <div class="card">
+              <div class="circularButton">
+                <img
+                  class="circlebutton"
+                  src="./play-button-svgrepo-com.svg"
+                  alt=""
+                />
+              </div>
+              <img src="./danceparty.png" alt="" />
+              <h2 class="roboto">Dance Party Hits!</h2>
+              <p>
+                Our Dance Party Hits Playlist is packed with the hottest beats.
+              </p>
+            </div>
+          </div>
+          
+          </div>
+
+
+        <div class="player">
+          <div class="seekbar">
+            <div class="circle"></div>
+          </div>
+
+          <div class="player-system">
+            <div class="songinfo"></div>
+            <div class="playbutton">
+              <img
+                id="previous"
+                class="invert"
+                src="./previous-player.svg"
+                alt=""
+              />
+              <img id="play" class="invert" src="./play-player.svg" alt="" />
+              <img id="next" class="invert" src="./next-player.svg" alt="" />
+            </div>
+            <div class="songtime"></div>
+          </div>
+        </div>
+
+        <script src="script.js"></script>
+        
+        </div>
+    </div>
+  </body>
+</html>

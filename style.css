@@ -1,0 +1,686 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.no-select {
+    /* Yeh text select hone se rokta hai */
+    -webkit-user-select: none; /* Safari, Chrome */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* Internet Explorer/Edge */
+    user-select: none;         /* Standard tareeka */
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.left {
+  width: 25vw;
+  padding: 9.5px;
+  max-height: 100vh;
+}
+
+.right {
+  width: 75vw;
+  margin: 16px 4px;
+  position: relative;
+  max-width: 75vw;
+  max-height: 100vh;
+  overflow: scroll;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logomain {
+  width: 40px;
+  height: 40px;
+}
+.logo h2 {
+  padding-left: 4px;
+}
+.home ul li {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding-top: 14px;
+}
+
+.home ul li img {
+  width: 22px;
+}
+
+.library {
+  min-height: 70vh;
+  position: relative;
+}
+.head {
+  gap: 5px;
+  width: 100%;
+  padding-top: 14px;
+  font-weight: bold;
+  align-items: center;
+  font-size: 14px;
+}
+.head img {
+  width: 30px;
+}
+
+.left-mid {
+  margin-top: 17px;
+  max-height: 20vh;
+  overflow-y: scroll;
+  padding-bottom: 10px;
+  background-color: #121212;
+}
+.left-mid-part1 {
+  margin-bottom: 10px;
+  margin-top: 2px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #1f1f1f;
+}
+
+.left-mid-part1 button {
+  margin-top: 20px;
+  padding: 7px 17px;
+  border-radius: 30px;
+  border: none;
+}
+
+.left-mid-part1 h4 {
+  margin-top: 7px;
+}
+
+.left-mid-part2 {
+  margin-bottom: 10px;
+  margin-top: 2px;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #1f1f1f;
+}
+
+.left-mid-part2 button {
+  margin-top: 20px;
+  padding: 7px 17px;
+  border-radius: 30px;
+  border: none;
+}
+
+.left-mid-part2 h4 {
+  margin-top: 7px;
+}
+
+.footer {
+  display: flex;
+  position: fixed;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 13px;
+  color: grey;
+  position: absolute;
+  bottom: 0;
+  padding-bottom: 10px;
+}
+
+.footer a {
+  text-decoration: none;
+  color: grey;
+}
+
+.links:hover {
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #1f1f1f;
+  align-items: center;
+  border: none;
+  border-radius: 10px;
+}
+
+.header * {
+  padding: 5px;
+}
+
+.btn {
+  margin-right: 10px;
+  padding: 7px 20px;
+  border-radius: 30px;
+  border: none;
+}
+
+.btn:hover {
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.playlists {
+  padding: 10px;
+  position: relative;
+  z-index: 1;
+}
+
+.playlists h1 {
+  margin-left: 10px;
+}
+.cardContainer {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  gap: 10px;
+  padding: 10px;
+}
+
+.cardContainer::-webkit-scrollbar {
+  display: none;
+}
+
+.cardContainer.dragging {
+  cursor: grabbing;
+  scroll-behavior: auto;
+}
+
+.card {
+  width: 170px;
+  flex-shrink: 0;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #0c0c0c;
+  position: relative;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.card h2,
+.card p {
+  padding-top: 9px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.card h2 {
+  font-weight: 900;
+  font-size: 1.2rem;
+}
+
+.card img {
+  width: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.circularButton {
+  position: absolute;
+  z-index: 1;
+  top: 125px;
+  right: 15px;
+  opacity: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.card:hover .circularButton {
+  opacity: 1;
+  top: 110px;
+  right: 15px;
+}
+
+.circlebutton {
+  width: 50px;
+  height: 50px;
+}
+
+.card:hover {
+  background-color: #1c1c1c;
+}
+
+.circularButton:hover {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.playbutton {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  transform: scale(1.2);
+}
+.songtime {
+  flex: 1;
+  text-align: right;
+  padding-right: 10px;
+}
+
+.playbutton img:hover {
+  transform: scale(1.4);
+  cursor: pointer;
+}
+.player {
+  position: fixed;
+  bottom: 0px;
+  background-color: #010101;
+  margin-left: 13px;
+  margin-bottom: 2px;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  width: 70.5vw;
+  box-sizing: border-box;
+  height: 60px;
+  z-index: 100;
+}
+
+.player:hover {
+  background-color: #1c1c1c;
+}
+
+.songlist {
+  max-height: 150px;
+  overflow-y: scroll;
+  color: #ffffffce;
+  margin-top: 5px;
+}
+.playnow:hover {
+  color: white;
+}
+.info:hover {
+  color: white;
+}
+.songlist ul {
+  padding: 0 2px;
+}
+
+.songlist ul li {
+  display: flex;
+  justify-content: space-between;
+  gap: 34px;
+  cursor: pointer;
+  padding: 12px 0px;
+  border: 1px solid white;
+  margin: 12px 0px;
+  padding: 13px;
+  border-radius: 5px;
+}
+.info {
+  font-size: 13px;
+  width: 344px;
+}
+
+.playnow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-wrap: nowrap;
+}
+
+.playnow img {
+  padding-right: 2px;
+}
+
+.playnow span {
+  font-size: 12px;
+  padding-right: 20px;
+  text-wrap: nowrap;
+}
+
+.seekbar {
+  height: 3px;
+  width: 67vw;
+  border: 2px solid rgb(11, 11, 11);
+  background-color: #f9f8f8;
+  position: absolute;
+  bottom: 0%;
+  border-radius: 10px;
+  margin: 5px;
+}
+.circle {
+  width: 14px;
+  height: 14px;
+  border-radius: 30px;
+  background-color: white;
+  position: relative;
+  bottom: 6px;
+  left: 0%;
+  transition: left 0.5s linear;
+}
+
+.songinfo {
+  flex: 1;
+  text-align: left;
+  padding-left: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.seekbar:hover {
+  cursor: pointer;
+}
+.player-system {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.menu {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.home {
+  position: relative;
+}
+
+/* === NEW STYLES FOR PLAYLIST MODAL === */
+
+.playlist-modal {
+  /* --- 1. Use position: fixed to stop scrolling --- */
+  position: fixed;
+
+  /* --- 2. Match .right div's desktop styles --- */
+  border-radius: 15px;
+  top: 9px; /* Matches .right margin-top */
+  right: 10px; /* Matches .right margin-right */
+  width: 72.12vw; /* Matches .right width */
+  height: calc(90vh - 32px); /* 100% height minus top/bottom margins */
+  border-radius: 9px; /* This is the border-radius you wanted */
+
+  /* --- 3. Your existing styles --- */
+  background-color: #181818;
+  z-index: 50; /* MUST be less than player's z-index (100) */
+  transform: translateX(105%);
+  transition: transform 0.3s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box; /* Prevents padding from breaking layout */
+}
+
+/* This class will be added by JS to show the modal */
+.playlist-modal.active {
+  transform: translateX(0);
+}
+
+.modal-header {
+  border-top-left-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: #282828;
+  flex-shrink: 0; /* Prevents header from shrinking */
+}
+
+.modal-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.modal-close {
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #b3b3b3;
+  transition: color 0.2s;
+}
+
+.modal-close:hover {
+  color: #ffffff;
+}
+
+/* This makes the song list scrollable */
+.modal-songlist {
+  flex: 1; /* Takes up all remaining space */
+  overflow-y: auto;
+}
+
+.modal-songlist ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* --- NEW STYLES for Modal Song Items --- */
+
+/* --- NEW STYLES for Modal Song Items --- */
+
+.modal-song-item {
+  /* Copied from .songlist ul li */
+  display: flex;
+  justify-content: space-between; /* <-- THIS IS THE KEY */
+  gap: 15px; /* Optional: adds space */
+  cursor: pointer;
+  border: 1px solid white;
+  margin: 12px 10px; /* 12px top/bottom, 10px left/right */
+  padding: 10px 20px;
+  border-radius: 5px;
+
+  /* New styles for alignment */
+  align-items: center; /* Vertically center the icon and text */
+  transition: background-color 0.2s ease;
+}
+
+.modal-song-item:hover {
+  background-color: #2a2a2a; /* Simple hover effect */
+}
+
+/* * This is IMPORTANT. 
+ * We must override the 'width: 344px' 
+ * from your original .info class.
+*/
+.modal-song-item .info {
+  font-size: 15px; /* Match your original .info style */
+}
+
+/* Just to make it look a bit nicer */
+.modal-song-item .info .n:last-child {
+  color: #b3b3b3;
+  font-weight: 500;
+}
+
+.modal-song-item .playnow span {
+  font-size: 15px;
+}
+
+/* --- New styles for left panel close button --- */
+.logo {
+  /* This makes the logo and 'X' space apart */
+  justify-content: space-between;
+}
+
+#left-close-btn {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 5px 10px; /* Makes it easier to click */
+  display: none; /* Hide on desktop by default */
+}
+
+.playlist2 {
+  margin-bottom: 50px;
+}
+
+/* --- Styles for artist-pic to make it round and focused --- */
+.artist-pic {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid #333;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+}
+
+/* === NEW: PC/Desktop Layout Styles (Modal Only) === */
+@media (min-width: 601px) {
+  /* Target info box ONLY in the modal */
+  .modal-song-item .info {
+    display: flex; /* 1. Put on one line */
+    align-items: baseline; /* 2. Align text nicely */
+    width: 344px; /* 3. Restore fixed width */
+    flex-grow: 0; /* 4. Stop it from growing */
+    flex-shrink: 0; /* 5. Stop it from shrinking */
+  }
+
+  /* Add the " - " separator after the song name */
+  .modal-song-item .info .n:first-child::after {
+    content: " - ";
+    color: #b3b3b3;
+    margin: 0 4px;
+  }
+
+  /* Make artist name smaller on PC */
+  .modal-song-item .info .n:last-child {
+    font-size: 12px;
+    flex-shrink: 1; /* Allow artist name to be cut off if needed */
+  }
+}
+
+@media (max-width: 600px) {
+  .left {
+    position: absolute;
+    left: -100%;
+    transition: all 0.3s;
+    z-index: 1;
+    width: 330px;
+    height: 100vh;
+    max-height: 100vh;
+    z-index: 5;
+  }
+
+  .right {
+    width: 100vw;
+    margin: 16px 4px;
+    max-width: 100vw;
+    height: 99vh;
+    min-height: 99vh;
+    padding: 4px;
+  }
+
+  .close-btn {
+    opacity: 1;
+  }
+
+  .player {
+    background-color: #1c1c1c;
+    width: 91vw;
+    height: 80px;
+    min-width: 91vw;
+    margin-bottom: 30px;
+  }
+  .seekbar {
+    height: 3px;
+    width: 80vw;
+    border: none;
+    background-color: #f9f8f8;
+    position: absolute;
+    bottom: 0%;
+    border-radius: 10px;
+    margin: 5px;
+  }
+
+  .player-system {
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+
+  .songinfo {
+    flex: 1;
+    padding-left: 5px;
+    font-size: 13px;
+    padding-right: 5px;
+    margin-right: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .playbutton {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .songtime {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 14px;
+    padding-right: 5px;
+    padding-left: 5px;
+    margin-left: 10px;
+  }
+
+  .navpic {
+    opacity: 0;
+  }
+
+  .menu {
+    opacity: 1;
+    width: 40px;
+    height: 40px;
+  }
+
+  .cardContainer {
+    padding-left: 0px;
+    margin-left: 0px;
+  }
+
+  .firstcard {
+    margin-left: 0px;
+    padding-left: 2px;
+  }
+
+  .left-mid {
+    margin-top: 40px;
+    max-height: 120px;
+  }
+  .left-mid-part1 {
+    margin-top: 10px;
+  }
+  .songlist {
+    max-height: 310px;
+  }
+
+  .playlist-modal {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #181818; /* Dark background */
+    border-radius: 10px;
+    /* z-index: 50 hides it *behind* the .player (100)
+    but stays *above* the .playlists (default 0).
+  */
+    z-index: 50;
+
+    /* Start off-screen to the right */
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+
+    display: flex;
+    flex-direction: column;
+  }
+
+  #left-close-btn {
+    display: block;
+  }
+  .artist-pic {
+    width: 70px; /* Smaller size on mobile */
+    height: 70px;
+  }
+}
