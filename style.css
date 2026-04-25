@@ -992,3 +992,46 @@ body {
 .invert-mode svg {
   filter: invert(1) hue-rotate(180deg);
 }
+
+/* ===== VISUALIZER ===== */
+.visualizer {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  opacity: 0.3;
+  transition: 0.3s;
+}
+
+/* Bars */
+.visualizer span {
+  width: 4px;
+  height: 5px;
+  background: #1db954;
+  border-radius: 2px;
+
+  animation: bounce 1s infinite ease-in-out;
+  animation-play-state: paused;
+}
+
+/* Different delays */
+.visualizer span:nth-child(1) { animation-delay: 0s; }
+.visualizer span:nth-child(2) { animation-delay: 0.2s; }
+.visualizer span:nth-child(3) { animation-delay: 0.4s; }
+.visualizer span:nth-child(4) { animation-delay: 0.6s; }
+.visualizer span:nth-child(5) { animation-delay: 0.8s; }
+
+/* Animation */
+@keyframes bounce {
+  0%, 100% { height: 5px; }
+  50% { height: 20px; }
+}
+
+/* ACTIVE STATE */
+.visualizer.active {
+  opacity: 1;
+}
+
+.visualizer.active span {
+  animation-play-state: running;
+}

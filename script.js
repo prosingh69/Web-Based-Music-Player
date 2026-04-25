@@ -4,6 +4,7 @@ let allSongs = [];
 let currentSong = null;
 let currentIndex = 0;
 let favorites = JSON.parse(localStorage.getItem("favorites")) || [];
+let visualizer = null;
 
 // --- FETCH SONGS ---
 async function getSongsFromBackend() {
@@ -14,6 +15,15 @@ async function getSongsFromBackend() {
     console.error(err);
     return [];
   }
+}
+
+// --- VISUALIZER ---
+function startVisualizer() {
+  if (visualizer) visualizer.classList.add("active");
+}
+
+function stopVisualizer() {
+  if (visualizer) visualizer.classList.remove("active");
 }
 
 // --- FORMAT TIME ---
@@ -50,6 +60,7 @@ function playMusic(song, index = 0) {
 
   currentSong.play().then(() => {
     document.getElementById("play").src = "./pauses.svg";
+    startVisualizer();
   });
 
   document.querySelector(".songinfo").innerHTML =
@@ -69,7 +80,10 @@ function playMusic(song, index = 0) {
     }
   });
 
-  currentSong.addEventListener("ended", playNextSong);
+  currentSong.addEventListener("ended", () => {
+    stopVisualizer();    
+    playNextSong();
+  });
 }
 
 // --- NEXT / PREVIOUS ---
@@ -217,6 +231,7 @@ async function main() {
   const playBtn = document.getElementById("play");
   const nextBtn = document.getElementById("next");
   const prevBtn = document.getElementById("previous");
+  visualizer = document.querySelector(".visualizer");
 
   playBtn.onclick = () => {
     if (!currentSong) {
@@ -227,10 +242,12 @@ async function main() {
     if (currentSong.paused) {
       currentSong.play();
       playBtn.src = "./pauses.svg";
+      startVisualizer();   
     } else {
       currentSong.pause();
       playBtn.src = "./play-player.svg";
-    }
+      stopVisualizer();    
+  }
   };
 
   nextBtn.onclick = playNextSong;
